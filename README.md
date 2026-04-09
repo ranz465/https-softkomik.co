@@ -1,0 +1,2 @@
+# https-softkomik.co
+Softkomik
